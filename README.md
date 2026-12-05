@@ -25,7 +25,7 @@ non gouvernementale (ONG).
 | Anouar Baoutoul | EMSI Marrakech |
 | Adam Talibi | EMSI Marrakech |
 | Yassine Mguadda | EMSI Marrakech |
-| Maria | EMSI Marrakech |
+| Maria Jaidane | EMSI Marrakech |
 
 **Filière :** Ingénierie Informatique et Réseaux  
 **Niveau :** 4ème année  
