@@ -1,0 +1,32 @@
+write: (g=0): rw=write, bs=(R) 1024KiB-1024KiB, (W) 1024KiB-1024KiB, (T) 1024KiB-1024KiB, ioengine=libaio, iodepth=4
+fio-3.36
+Starting 1 process
+
+write: (groupid=0, jobs=1): err= 0: pid=1091: Mon Dec  7 14:18:29 2026
+  write: IOPS=241, BW=241MiB/s (253MB/s)(4846MiB/20068msec); 0 zone resets
+    slat (usec): min=139, max=12775, avg=445.80, stdev=741.38
+    clat (usec): min=35, max=162651, avg=16077.76, stdev=24910.25
+     lat (usec): min=897, max=162846, avg=16523.56, stdev=24937.47
+    clat percentiles (usec):
+     |  1.00th=[   865],  5.00th=[  1123], 10.00th=[  1369], 20.00th=[  1745],
+     | 30.00th=[  2278], 40.00th=[  3916], 50.00th=[  5735], 60.00th=[  7111],
+     | 70.00th=[  9110], 80.00th=[ 23725], 90.00th=[ 56886], 95.00th=[ 72877],
+     | 99.00th=[105382], 99.50th=[117965], 99.90th=[152044], 99.95th=[154141],
+     | 99.99th=[162530]
+   bw (  KiB/s): min=53141, max=1759232, per=100.00%, avg=247420.55, stdev=334594.77, samples=40
+   iops        : min=   51, max= 1718, avg=241.25, stdev=326.84, samples=40
+  lat (usec)   : 50=0.02%, 100=0.04%, 500=0.04%, 750=0.21%, 1000=2.35%
+  lat (msec)   : 2=23.13%, 4=14.57%, 10=31.74%, 20=6.73%, 50=9.02%
+  lat (msec)   : 100=10.71%, 250=1.44%
+  cpu          : usr=3.37%, sys=9.08%, ctx=2477, majf=0, minf=13
+  IO depths    : 1=0.1%, 2=0.1%, 4=99.9%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwts: total=0,4846,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=4
+
+Run status group 0 (all jobs):
+  WRITE: bw=241MiB/s (253MB/s), 241MiB/s-241MiB/s (253MB/s-253MB/s), io=4846MiB (5081MB), run=20068-20068msec
+
+Disk stats (read/write):
+  vda: ios=0/4783, sectors=0/9775392, merge=0/20, ticks=0/73091, in_queue=73092, util=87.31%
